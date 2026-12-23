@@ -1,6 +1,6 @@
 # SRA-Net: Semantic-Guided Expert Routing and Cross-Frequency Adaptation for Image Dehazing
 
-This is the official repository for **SRA-Net**, a semantic-guided routing and adaptation network for single-image dehazing.
+This is the official repository for **SRA-Net**, a semantic-guided routing and adaptation network for image dehazing.
 
 ## 📖 Overview
 
@@ -16,7 +16,7 @@ Experiments on synthetic and real-world dehazing benchmarks show that SRA-Net pe
 
 ## 📦 Release Status
 
-This initial release includes the project utilities. The complete source code and pretrained models are planned for public release upon publication of the paper.
+The complete source code is planned for public release upon publication of the paper.
 
 ## 🎓 Citation
 
